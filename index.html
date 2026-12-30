@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Alfie Moreno | Creativo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<meta name="description" content="Alfonso Rodríguez Moreno. Creativo en Monterrey. Campañas para Harmon Hall, Doña Tota y La Costeña.">
+<meta property="og:title" content="Alfie Moreno | Creativo">
+<meta property="og:description" content="Concepto y copy. Campañas, naming y estrategia creativa para redes sociales.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://alfiemoreno.github.io/assets/corona.jpg">
+<meta property="og:url" content="https://alfiemoreno.github.io/">
+<link rel="icon" href="chispa.svg">
+<link rel="preload" href="assets/lib/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/corona.jpg" as="image">
+<link rel="stylesheet" href="universos.css">
+<link rel="stylesheet" href="corte.css">
+</head>
+<body>
+<div id="signal" aria-hidden="true"><div class="code" id="code">✳</div><div class="bar"><i></i></div></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<nav class="nav pad" aria-label="Principal">
+ <a class="mark" href="#hero">Alfie Moreno<sup>©27</sup></a>
+ <ul id="menu">
+  <li><a href="#sobre" data-i18n="n2">Sobre mí</a></li>
+  <li><a href="#universos" data-i18n="n1">Campañas</a></li>
+  <li><a href="#redes" data-i18n="n3">Redes</a></li>
+ </ul>
+ <div class="tools">
+  <a class="touch" href="#contacto"><span data-i18n="n4">Contacto</span> ↗</a>
+  <div class="lang" role="group" aria-label="Idioma">
+   <button type="button" id="l-es" aria-pressed="true">ES</button>
+   <button type="button" id="l-en" aria-pressed="false">EN</button>
+  </div>
+  <button id="menuBtn" aria-label="Menú" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+ </div>
+</nav>
+<main>
+<section id="hero" aria-label="Apertura">
+ <div class="stick">
+  <div id="orbit"><video id="corona" poster="assets/corona.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+  <button class="spark-hit" id="spark" type="button" data-cur aria-label="Encender la chispa">
+   <svg viewBox="0 0 170 170" aria-hidden="true"><circle class="track" cx="85" cy="85" r="80"/><circle class="prog" id="sparkProg" cx="85" cy="85" r="80"/></svg>
+  </button>
+  <span class="spark-hint lbl" id="sparkHint">Mantén presionado</span>
+  <div class="hero-after" id="heroAfter"><p data-i18n="after">Alfonso Rodríguez Moreno</p></div>
+  <div class="hero-ui pad" id="heroUI">
+   <div></div>
+   <div class="hero-copy">
+    <p class="rv" id="h1"><span class="mask"><span data-i18n="h1a">Creativo</span></span>
+    <span class="mask"><span class="it" data-i18n="h1b">Concepto y copy</span></span></p>
+    <div class="hero-side rv"><p data-i18n="sub">Monterrey, México</p>
+     <a class="pill solid" href="#universos" data-cur><span data-i18n="cta1">Ver campañas</span><span class="arr">↗</span></a>
+    </div>
+   </div>
+   <div class="mega-row"><h1 class="mega" id="mega">Alfie Moreno</h1><div class="alias"><span data-i18n="role">Creativo</span><span class="lbl">Alfonso Rodríguez Moreno</span></div></div>
+  </div>
+ </div>
+</section>
+<section id="sobre" aria-labelledby="bio">
+ <div class="stick portraitScene" data-tint="normal">
+  <div class="portraitFilm">
+   <img src="assets/alfie.jpg" alt="Alfonso Rodríguez Moreno" width="1085" height="1550">
+   <div class="screenPrint"></div>
+  </div>
+  <div class="shade"></div>
+  <div class="bio-copy">
+   <h2 id="bio"><span id="greeting">¡Hola!</span><br><em id="intro">Soy Alfie Moreno.</em></h2>
+   <div id="bioText"><p id="career"></p><p id="leadership"></p><p id="languages"></p></div>
+  </div>
+ </div>
+</section>
+<section id="campanas" aria-label="Campañas">
+ <div id="universos">
+  <div class="stick">
+   <div class="tags" id="tags"></div>
+   <div class="uni-ui pad">
+    <div class="top"><h2><span data-i18n="n1">Campañas</span><br><span class="it" data-i18n="uH2">y cuentas</span></h2>
+     <p class="lbl" data-i18n="uTag">Elige una estrella para entrar</p></div>
+    <nav class="idx" id="idx" aria-label="Casos"></nav>
+   </div>
+  </div>
+ </div>
+ <div id="casos"></div>
+</section>
+<section id="redes" class="pad">
+ <div class="socialTop"><h2 class="rv"><span data-i18n="n3">Redes</span><br><span class="it" data-i18n="social">sociales</span></h2>
+ <div><div id="socialRoles"></div><div class="lbl" data-i18n="selected">Publicaciones seleccionadas</div><div class="filtros" id="filtros"></div></div></div>
+ <div id="galeria"></div>
+ <div id="contacto">
+  <div class="stick">
+   <h2 data-i18n="closing">¿Y si la próxima idea la creamos juntos?</h2>
+   <svg class="wink" viewBox="0 0 84 84" aria-hidden="true"><path class="eyes" d="M30 33v7M54 33v7"/><path class="smile" d="M20 52c10 18 34 18 44 0" pathLength="1"/></svg>
+   <div class="contact"><a class="pill solid" href="mailto:alfiemorenodesign@gmail.com">alfiemorenodesign@gmail.com <span class="arr">↗</span></a>
+   <button type="button" class="copy" id="mail" data-i18n="copy">Copiar correo</button></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="pad"><span class="lbl">© 2027 Alfie Moreno</span><a href="#hero" data-i18n="up">Volver a la chispa ↑</a></footer>
+<dialog id="visor"><button autofocus id="cerrar" aria-label="Cerrar">×</button><div id="contenido"></div></dialog>
+<noscript>Alfie Moreno | Creativo  <a href="mailto:alfiemorenodesign@gmail.com">alfiemorenodesign@gmail.com</a></noscript>
+<script src="assets/lib/three.min.js"></script>
+<script src="assets/lib/lenis.min.js"></script>
+<script src="redes.js"></script>
+<script src="universos.js"></script>
+</body></html>
